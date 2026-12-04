@@ -32,3 +32,26 @@ Get-AppLockerPolicy -Effective | select -ExpandProperty RuleCollections
 ```
 Get-AppLockerPolicy -Local | Test-AppLockerPolicy -path C:\Windows\System32\cmd.exe -User Everyone
 ```
+
+## System Information
+
+### Tasklist
+
+```
+tasklist /svc
+```
+
+### Display All Environment Variables
+
+```
+set
+```
+
+### Systeminfo
+Version checken -> Patches installiert?
+
+```
+systeminfo
+wmic qfe
+```
+
