@@ -52,6 +52,11 @@ Version checken -> Patches installiert?
 
 ```
 systeminfo
+
+//updates checken in cmd:
 wmic qfe
+
+//updates checken in powershell:
+Get-HotFix | ft -AutoSize
 ```
 
