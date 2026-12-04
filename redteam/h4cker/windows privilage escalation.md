@@ -1,5 +1,5 @@
 # Windows Privilage Escalation
-
+https://swisskyrepo.github.io/InternalAllTheThings/redteam/escalation/windows-privilege-escalation/
 ## Network Information
 
 We should always look at routing tables to view information about the local network and networks around it. We can also gather information about the local domain (if the host is part of an Active Directory environment), including the IP addresses of domain controllers.
@@ -60,3 +60,46 @@ wmic qfe
 Get-HotFix | ft -AutoSize
 ```
 
+### Installierte Software
+
+```
+wmic product get name
+
+Get-WmiObject -Class Win32_Product |  select Name, Version
+```
+
+### Display Running Processes
+
+```
+netstat -ano
+```
+
+
+## User & Group Information
+
+```
+//Logged-In Users
+query user
+
+//Current User
+echo %USERNAME%
+
+//Current User Privileges
+whoami /priv
+
+//Current User Group Information
+whoami /groups
+
+//Get All Users
+net user
+
+//Get All Groups
+net localgroup
+
+//Details About a Group
+net localgroup administrators
+
+//Get Password Policy & Other Account Information
+net accounts
+
+```
