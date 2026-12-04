@@ -39,6 +39,9 @@ Get-AppLockerPolicy -Local | Test-AppLockerPolicy -path C:\Windows\System32\cmd.
 
 ```
 tasklist /svc
+
+//Nach einer PID suchen
+tasklist /FI "PID eq 1234"
 ```
 
 ### Display All Environment Variables
